@@ -29,26 +29,6 @@ Async trading system for Polymarket BTC 5-minute prediction markets, covering:
 
 Built as a production-oriented event loop with ~10–15K LOC across ~70 modules and 36 test files covering unit/integration tests, kill-switch drills, and soak testing.
 
-**Hyperliquid Perpetuals Bot** · Private
-
-Venue-agnostic crypto trading system built around a ports-and-adapters architecture.  
-It processes real L2 order-book and funding data through a multi-signal strategy and risk layer before simulation or execution.
-
-Also includes an event-driven backtesting subsystem for research across microstructure, cross-sectional behavior, leverage, and funding-carry dynamics.
-
-**Kafka Trading Simulation** · Private
-
-Event-driven trading simulator built on a 3-broker Kafka KRaft cluster.  
-Models market data, orders, risk, execution, positions, PnL, and audit as independent services.
-
-Configured with `RF=3`, `min ISR=2`, and `acks=all`, with experiments focused on event sourcing, offset replay, and broker failure behaviour.
-
-**Quant System v2** · Private
-
-A rebuild of my personal quantitative trading infrastructure using `nautilus_trader`, initially aimed at IBKR paper trading.
-
-Designed around strict type checking, automated quality gates, and explicit safety invariants, with `PAPER` and `DRY_RUN` enabled by default.
-
 ---
 
 ### 🛠️ Developer Tooling
